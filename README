@@ -1,27 +1,23 @@
 # Enhanced xv6 Operating System 
 
-An extended version of the MIT xv6 RISC-V operating system developed as part of the **CS3523: Operating Systems II** course at **IIT Hyderabad**.
-
 This project enhances the xv6 kernel by implementing custom system calls, a System Call-Aware Multi-Level Feedback Queue (SC-MLFQ) scheduler, virtual memory management with page replacement and swapping, and a disk-backed swap subsystem integrated with disk scheduling and RAID concepts.
 
----
+# Features
 
-## Features
-
-### Custom System Calls
+# Custom System Calls
 - Added custom kernel system calls
 - Process relationship queries
 - Per-process system call accounting
 - Kernel-level process statistics
 
-### SC-MLFQ Scheduler
+# SC-MLFQ Scheduler
 - Replaced the default Round Robin scheduler
 - Implemented a 4-level System Call-Aware Multi-Level Feedback Queue
 - CPU-bound process demotion
 - Interactive process prioritization
 - Global priority boosting to prevent starvation
 
-### Virtual Memory Management
+# Virtual Memory Management
 - Lazy page allocation
 - Page fault handling
 - Global frame table
@@ -29,13 +25,13 @@ This project enhances the xv6 kernel by implementing custom system calls, a Syst
 - Scheduler-aware page eviction
 - Per-process memory statistics
 
-### Swap Management
+# Swap Management
 - Page swapping between physical memory and swap space
 - Swap-in and swap-out mechanisms
 - Disk-backed swap implementation
 - Page restoration on access
 
-### Storage System Enhancements
+# Storage System Enhancements
 - Disk scheduling policies
   - FCFS
   - SSTF
@@ -44,59 +40,14 @@ This project enhances the xv6 kernel by implementing custom system calls, a Syst
   - Mirroring
   - Parity
 
----
-
-## Tech Stack
-
+# Tech Stack
 - C
 - xv6 (RISC-V)
 - QEMU
 - GNU Make
 - Linux
 
----
-
-## Repository Structure
-
-```
-.
-├── kernel/
-├── user/
-├── mkfs/
-├── fs/
-├── Makefile
-└── README.md
-```
-
----
-
-## Build and Run
-
-Clone the repository
-
-```bash
-git clone <repository-url>
-cd enhanced-xv6-os
-```
-
-Build xv6
-
-```bash
-make
-```
-
-Run xv6
-
-```bash
-make qemu
-```
-
----
-
-## Key Concepts Demonstrated
-
-- Operating System Design
-- Kernel Programming
+# Key Concepts Demonstrated
 - System Calls
 - Process Management
 - CPU Scheduling
@@ -104,22 +55,14 @@ make qemu
 - Page Replacement
 - Page Fault Handling
 - Swapping
-- Storage Systems
 - Disk Scheduling
 - RAID
 - Synchronization
-- Low-level Systems Programming
 
----
-
-## Learning Outcomes
+# Learning Outcomes
 
 This project provided hands-on experience with core operating system internals by extending the xv6 kernel across multiple subsystems, including process management, scheduling, memory management, and storage. It involved modifying kernel data structures, implementing scheduling and paging algorithms, handling traps and page faults, and integrating multiple OS components into a cohesive system.
 
----
-
-## Acknowledgements
-
-- MIT PDOS xv6 Operating System
+# Acknowledgements
+- Abhijit Das: Prof at IIT Hyderabad
 - CS3523: Operating Systems II
-- IIT Hyderabad
